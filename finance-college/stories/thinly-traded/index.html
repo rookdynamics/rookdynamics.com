@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Thinly Traded &mdash; Finance College</title>
+<meta name="description" content="Fiction. Thinly Traded, a story from Realistic Finance Fiction (Pink Sheets).">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/finance-college/assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/finance-college/assets/fc.css">
+<link rel="stylesheet" href="/finance-college/stories/stories.css">
+<script>(function(){var t=null;try{t=localStorage.getItem('rd-theme');}catch(e){}if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}})();</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/finance-college/"><img src="/finance-college/assets/icon.png" alt="" width="40" height="40"><b>Finance College</b></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+    <button class="theme-btn" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <label for="nav-toggle" class="menu-btn" aria-hidden="true"><span></span><span></span><span></span></label>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="/finance-college/#inside">What's inside</a></li>
+        <li><a href="/finance-college/#how">How it works</a></li>
+        <li><a href="/finance-college/stories/" aria-current="page">Fiction</a></li>
+        <li><a href="/finance-college/privacy/">Privacy</a></li>
+        <li><a href="/finance-college/terms/">Terms</a></li>
+        <li><a class="btn btn-dark" href="/finance-college/support/">Get support</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="single reading">
+<div class="wrap">
+<article class="story">
+<p class="kicker">Fiction</p>
+<h1>Thinly Traded</h1>
+<p class="setting"><em>One Tuesday in mid-December with Denise Kowalczyk, a fictional individual in Dayton, Ohio, who trades unlisted stocks through Interactive Brokers&#x27; Trader Workstation. She, her nephew, the three companies, and all prices are invented. The market tiers, the quoting rules, the broker&#x27;s restrictions, and the financing mechanics are real. Times are Eastern.</em></p>
+<nav class="toc" aria-label="Scenes">
+<p>Scenes</p>
+<ol>
+<li><a href="#7-50-a-m-the-name">7:50 a.m. The name</a></li>
+<li><a href="#8-15-a-m-the-workstation">8:15 a.m. The workstation</a></li>
+<li><a href="#8-40-a-m-depth">8:40 a.m. Depth</a></li>
+<li><a href="#9-31-a-m-the-bid">9:31 a.m. The bid</a></li>
+<li><a href="#10-20-a-m-the-one-she-cant-see">10:20 a.m. The one she can&#x27;t see</a></li>
+<li><a href="#11-05-a-m-tyler">11:05 a.m. Tyler</a></li>
+<li><a href="#12-40-p-m-the-fill">12:40 p.m. The fill</a></li>
+<li><a href="#2-15-p-m-the-filing">2:15 p.m. The filing</a></li>
+<li><a href="#4-00-p-m-no-close">4:00 p.m. No close</a></li>
+</ol>
+</nav>
+<h2 id="7-50-a-m-the-name">7:50 a.m. The name</h2>
+<p>Denise Kowalczyk had audited municipal water authorities for twenty-eight years, and she still called it the pink sheets, though nothing about it had been pink or a sheet for a long time.</p>
+<p>The name came from paper. For most of the last century, dealers&#x27; quotes in stocks that weren&#x27;t listed on any exchange were printed daily on pink stock and mailed to brokers. The company that printed them is now called OTC Markets Group. It runs an electronic system, OTC Link, on which broker-dealers post the prices at which they&#x27;ll buy and sell about twelve thousand securities. It isn&#x27;t an exchange and has no opening bell, no specialist, and no single official price. What it publishes is a list of dealers and what each one says it&#x27;ll pay.</p>
+<p>What it does have is tiers, and Denise checked them before anything else, because the tier said how much a company was willing to tell her.</p>
+<pre tabindex="0">
+OTCQX          audited, current, meets financial standards
+OTCQB          current reporting, audited annuals, 1c minimum bid
+OTCID          baseline disclosure, management certifies it
+PINK LIMITED   little or no company involvement; a warning
+EXPERT         no current public information; no quotes for retail</pre>
+<p>The old middle tier, Pink Current, had been abolished in July 2025 and replaced by OTCID. Companies that didn&#x27;t apply were pushed down to Pink Limited or to the Expert Market.</p>
+<p>She had positions in three of the five.</p>
+<h2 id="8-15-a-m-the-workstation">8:15 a.m. The workstation</h2>
+<p>Trader Workstation is the desktop program Interactive Brokers gives its customers, and it looks like it was designed by people who trade for a living and have never been asked their opinion about fonts. Denise ran the layout called Mosaic. It had a watchlist on the left, an order entry panel, a chart, a news pane, and a window at the bottom listing every order she had working.</p>
+<p>Getting permission to trade these stocks at all had taken a separate request. The broker files them under a permission called United States (Penny Stocks). An applicant must be at least twenty-one, must log in with two-factor authentication, and has to meet experience and financial criteria the firm won&#x27;t disclose.</p>
+<p>Her watchlist had nineteen names. The one at the top was a bank.</p>
+<pre tabindex="0">
+MRVB  MARROW VALLEY BANCORP        OTCID     PINK
+BID 31.50 x 100     ASK 33.25 x 100     LAST 32.00
+VOLUME (prev) 300   AVG VOL (90d) 640</pre>
+<p>A one-branch-turned-four-branch bank in southern Indiana, with 1.2 million shares outstanding. It earned $4.10 a share last year and paid $1.20 of it out. Its tangible book value was $47.80. It traded, when it traded, around thirty-two dollars, because nobody had heard of it and you couldn&#x27;t buy enough of it to matter to a fund.</p>
+<p>That was the whole thesis. In this market she was hardly ever outsmarting anyone. She was being paid to tolerate something professionals couldn&#x27;t, which was owning a thing that might take four months to sell.</p>
+<p>The spread was a dollar seventy-five, five and a half percent of the price. On a listed stock that would be a scandal. Here it was Tuesday.</p>
+<h2 id="8-40-a-m-depth">8:40 a.m. Depth</h2>
+<p>She opened the Market Depth window, which took a paid subscription to OTC Markets&#x27; real-time data.</p>
+<pre tabindex="0">
+MRVB  MARKET DEPTH
+  MPID   SIZE   BID    |   ASK    SIZE   MPID
+  CSTI   100   31.50   |  33.25   100    NITE
+  GTSM   100   31.05   |  33.90   100    CDEL
+  CDEL   100   30.25   |  34.50   200    ETRF
+  NITE   100   30.00   |  36.00   100    GTSM</pre>
+<p>Each row was one dealer. The four-letter codes were market participant identifiers, one per firm.</p>
+<p>The sizes weren&#x27;t real. A rule sets the minimum size a dealer&#x27;s quote must be good for, by price. A hundred shares for anything from a dollar to $174.99. A thousand between fifty-one cents and a dollar. Ten thousand for anything under a dime. Most dealers posted the minimum and nothing more. The hundred shares at 33.25 might have twenty thousand behind it or none. The only way to find out was to trade the hundred and see whether the offer came back.</p>
+<p>She&#x27;d spent her first year believing what message boards said about this window: that dealers signaled each other with odd-sized trades, that a particular firm on the offer meant a particular thing. None of it had survived contact with her own records. A dealer on the offer in a stock like this was almost always just representing somebody&#x27;s sell order.</p>
+<p>Hers was no different, on the other side. Under the display rule, when she entered a limit order that improved the best price, the dealer who received it had to show it. Her order was itself the quote.</p>
+<h2 id="9-31-a-m-the-bid">9:31 a.m. The bid</h2>
+<p>December was the one month she could count on sellers. People who&#x27;d lost money on a stock sold it before year-end to claim the loss on their taxes, and in a name that traded six hundred shares a day, one such person was a flood.</p>
+<p>She&#x27;d been bidding for a week.</p>
+<pre tabindex="0">
+ORDER   BUY 400 MRVB   LMT 31.60   GTC
+DESTINATION  SMART     STATUS  working</pre>
+<p>She never used market orders. In a stock with a hundred shares offered, a market order for four hundred buys the first hundred at 33.25 and the rest wherever it can find them.</p>
+<p>At 9:31 the inside bid on her screen changed from 31.50 to 31.60, a hundred shares, under a dealer&#x27;s code. That was her. Nobody watching would know it was a retired auditor in Dayton and not the dealer&#x27;s own money, which was part of the point.</p>
+<p>Then she did what the job mostly consisted of, which was nothing.</p>
+<h2 id="10-20-a-m-the-one-she-cant-see">10:20 a.m. The one she can&#x27;t see</h2>
+<p>The third name on her list had a blank where the quote should be.</p>
+<pre tabindex="0">
+CTDC  CARVER TOOL &amp; DIE CO     EXPERT MARKET
+BID  --      ASK  --      LAST  --
+POSITION  2,100     AVG COST  14.20</pre>
+<p>Carver made cutting dies in Michigan and had done so since 1931. It had about four hundred shareholders. Three years ago it had mailed them a twelve-page annual report every spring and published nothing anywhere else.</p>
+<p>That used to be enough. Then a federal rule called 15c2-11 was amended, effective September 28, 2021. Since then a dealer can&#x27;t publish its own quote in a stock unless the company&#x27;s current information is publicly available. More than two thousand securities that didn&#x27;t comply were moved to the Expert Market. Dealers there can only post quotes that represent unsolicited customer orders, and those quotes aren&#x27;t distributed to retail investors at all.</p>
+<p>So she owned 2,100 shares of a profitable company and wasn&#x27;t permitted to see what anyone would pay for them. Her broker would let her sell. It wouldn&#x27;t let her buy more.</p>
+<p>She had a sell order in at 22.00, good till cancelled, entered blind. It had been there for five months. She got the annual report in the mail because she was a shareholder, and by her arithmetic the company was worth about twenty-six dollars a share. Somewhere there was presumably someone who&#x27;d pay that. The rule existed to protect people from stocks with no information. In her case it had mostly protected the next buyer from finding her.</p>
+<p>She counted Carver, at cost, as the price of learning what &quot;liquidity&quot; meant.</p>
+<h2 id="11-05-a-m-tyler">11:05 a.m. Tyler</h2>
+<p>Her nephew texted a ticker and three rocket emojis.</p>
+<p><em>VLTH. Lithium. Going to a penny. Aunt D you in??</em></p>
+<p>She typed it into the workstation.</p>
+<pre tabindex="0">
+VLTH  VOLTARIS LITHIUM HOLDINGS    PINK LIMITED
+BID 0.0030 x 10,000    ASK 0.0031 x 10,000
+VOLUME 212,400,000</pre>
+<p>Three-tenths of a cent. Below a dollar, these stocks can be quoted in hundredths of a cent, so the smallest possible move, from 0.0030 to 0.0031, was 3.3 percent. The ten thousand shares on the bid were the regulatory minimum and were worth thirty dollars.</p>
+<p>She called him.</p>
+<p>&quot;How much?&quot;</p>
+<p>&quot;Two million shares. Sixty-two hundred bucks. Got them at thirty-one.&quot;</p>
+<p>&quot;Where?&quot;</p>
+<p>&quot;On my phone app. Why?&quot;</p>
+<p>&quot;Because I&#x27;m looking at the share count.&quot; She had the company&#x27;s page on the OTC Markets website open in a browser. It showed, for any company, the number of shares authorized and outstanding and the date the transfer agent last confirmed them.</p>
+<pre tabindex="0">
+VOLTARIS LITHIUM HOLDINGS     share structure
+AUTHORIZED            3,500,000,000
+OUTSTANDING  (Jun)    1,920,000,000
+OUTSTANDING  (Dec)    3,410,000,000</pre>
+<p>&quot;There were one-point-nine billion shares in June. There are three-point-four billion now. Where do you think a billion and a half shares came from?&quot;</p>
+<p>&quot;They... sold stock?&quot;</p>
+<p>&quot;They borrowed money. Read the notes to the financials. I&#x27;ll wait.&quot;</p>
+<p>He didn&#x27;t, so she did it for him. The company had no revenue. It funded itself with convertible notes. A lender handed over, say, $85,000. After a holding period of six months or a year, the lender could turn the note into stock. The price wasn&#x27;t fixed, though. It was set at 61 percent of the lowest trade in the previous twenty days.</p>
+<p>&quot;Lowest trade last month was twenty-four hundredths of a cent,&quot; she said. &quot;Sixty-one percent of that is about fifteen hundredths. Eighty-five thousand dollars at that price is fifty-eight million shares. He sells them at thirty hundredths. That&#x27;s a hundred and seventy-four thousand dollars back on eighty-five.&quot;</p>
+<p>&quot;So he doubles his money.&quot;</p>
+<p>&quot;At any price. If the stock halves, he converts at half and gets twice the shares. He doesn&#x27;t care where it trades. He needs volume to sell into.&quot; She looked at the 212 million shares. &quot;Somebody&#x27;s providing it.&quot;</p>
+<p>&quot;There&#x27;s a lot of buzz on it.&quot;</p>
+<p>&quot;I&#x27;m sure there is. Tyler, who do you think you bought from?&quot;</p>
+<h2 id="12-40-p-m-the-fill">12:40 p.m. The fill</h2>
+<pre tabindex="0">
+12:40:16   BOT 200 MRVB @ 31.60    PINK
+COMMISSION  1.00</pre>
+<p>Half her order. Somebody had hit her bid for two hundred shares and stopped. The bid on the screen rebuilt itself at 31.60, a hundred shares, the rest of her order still standing.</p>
+<p>Commissions weren&#x27;t the cost in this market. Her cost was the spread, and by sitting on the bid she&#x27;d let someone else pay it.</p>
+<p>The position was now 9,600 shares, eight-tenths of one percent of the bank.</p>
+<p>That brought a second problem that people who trade large companies never meet. Securities law treats anyone who controls a company as an insider and limits how fast they can sell. The yardstick for unlisted stocks is one percent of the shares outstanding. Her broker watched for customers whose holdings or trading came close to that line, and its published policy was that it could restrict trading in the stock until a compliance review was done.</p>
+<p>She&#x27;d had the questionnaire once before, on a different name. <em>Are you an officer, director, or ten percent holder? How did you acquire the shares?</em> It had taken nine days to clear. She resolved to stop at ten thousand.</p>
+<h2 id="2-15-p-m-the-filing">2:15 p.m. The filing</h2>
+<p>Voltaris put out a notice at 2:10. It wasn&#x27;t a press release. It was a filing with the state where the company was incorporated, picked up by the disclosure service: an amendment raising the authorized shares from 3.5 billion to 10 billion.</p>
+<p>Denise read it twice. A company that has issued 3.41 billion of an allowed 3.5 billion has run out of stock to hand its lenders. Raising the ceiling to ten billion told her how much more it expected to print.</p>
+<pre tabindex="0">
+VLTH   BID 0.0019 x 10,000    ASK 0.0020 x 10,000
+VOLUME 388,000,000     CHG -38.7%</pre>
+<p>Tyler&#x27;s two million shares were worth $3,800.</p>
+<p>He called at 2:30. He wanted to know if he should buy more down here.</p>
+<p>&quot;I couldn&#x27;t if I wanted to, some days,&quot; she said. &quot;If OTC Markets puts its buyer-beware flag on a stock, my broker won&#x27;t take an opening order in it. Sells only. They haven&#x27;t flagged this one. They do flag for promotion.&quot;</p>
+<p>&quot;So is that a no?&quot;</p>
+<p>&quot;Tyler. I own a bank that earns four dollars a share and I can&#x27;t find anyone to sell it to me. You own something where four hundred million shares changed hands today. Ask yourself why yours is the easy one to buy.&quot;</p>
+<h2 id="4-00-p-m-no-close">4:00 p.m. No close</h2>
+<p>Four o&#x27;clock arrived and nothing in particular happened, because nothing here closes with an auction. Dealers pulled their quotes or left them. The last trade in the bank was hers, at 12:40. That would be its closing price in tomorrow&#x27;s newspapers, if any newspaper still printed it.</p>
+<p>There was a night session now, eight in the evening to four in the morning, Sunday through Thursday. She&#x27;d looked at it once. In her names there was nobody there.</p>
+<p>She left the bid working and opened the spreadsheet.</p>
+<pre tabindex="0">
+TUESDAY
+Bought         200 MRVB @ 31.60        $6,320.00
+Commission                                 $1.00
+Orders working   7        Filled   1
+
+THIS YEAR
+Account value                          $318,400
+Positions                                    19
+Purchases and sales                          64
+Realized gains                         +$24,900
+Realized losses                         -$9,300
+Dividends                               +$7,150
+Commissions                               -$214
+Market data                               -$290
+Carver Tool &amp; Die (no quote; at cost)   $29,820</pre>
+<p>Sixty-four trades in a year. Tyler had made more than that since October.</p>
+<p>The return looked good and she didn&#x27;t trust it. Nine percent of the account was a stock she couldn&#x27;t price. Half the rest couldn&#x27;t be sold inside a month without moving the market against herself. One of the losses had been a company that simply stopped publishing and slid into the Expert Market at a third of what she&#x27;d paid. The gains came from three takeovers, each of a small bank by a bigger one, each announced on a morning she hadn&#x27;t predicted.</p>
+<p>Tyler&#x27;s trade and hers sat on the same system and were quoted by the same dealers under the same rules. In his, the company manufactured the supply. In hers, there wasn&#x27;t any. She&#x27;d come to think that was the only question that mattered down here: who was selling, and why they had to.</p>
+<p>She set an alert on the bank at 31.60 and went to make dinner.</p>
+<nav class="pager" aria-label="Stories">
+<a rel="prev" href="/finance-college/stories/eleven-under/">Previous: Eleven Under</a>
+<a rel="next" href="/finance-college/stories/the-float/">Next: The Float</a>
+<a href="/finance-college/stories/">All stories</a>
+</nav>
+<footer class="notice">These stories are fiction. The people, firms, trades and prices are invented to show how things happen in markets. Real exchanges, companies, rules and past events appear as background. Nothing here is financial advice.<small class="fees">* Fees and costs in these stories are fictional.</small></footer>
+</article>
+</div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; 2026 Rook Dynamics LLC</div>
+    <ul class="plain">
+      <li><a href="/finance-college/">Finance College</a></li>
+      <li><a href="/finance-college/support/">Support</a></li>
+      <li><a href="/finance-college/terms/">Terms</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="/finance-college/assets/fc.js"></script>
+</body>
+</html>

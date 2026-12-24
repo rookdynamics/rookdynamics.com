@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Waterfall &mdash; Finance College</title>
+<meta name="description" content="Fiction. The Waterfall, a story from Realistic Finance Fiction (Clearinghouse Default).">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/finance-college/assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/finance-college/assets/fc.css">
+<link rel="stylesheet" href="/finance-college/stories/stories.css">
+<script>(function(){var t=null;try{t=localStorage.getItem('rd-theme');}catch(e){}if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}})();</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/finance-college/"><img src="/finance-college/assets/icon.png" alt="" width="40" height="40"><b>Finance College</b></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+    <button class="theme-btn" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <label for="nav-toggle" class="menu-btn" aria-hidden="true"><span></span><span></span><span></span></label>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="/finance-college/#inside">What's inside</a></li>
+        <li><a href="/finance-college/#how">How it works</a></li>
+        <li><a href="/finance-college/stories/" aria-current="page">Fiction</a></li>
+        <li><a href="/finance-college/privacy/">Privacy</a></li>
+        <li><a href="/finance-college/terms/">Terms</a></li>
+        <li><a class="btn btn-dark" href="/finance-college/support/">Get support</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="single reading">
+<div class="wrap">
+<article class="story">
+<p class="kicker">Fiction</p>
+<h1>The Waterfall</h1>
+<p class="setting"><em>Four days at Meridian Clear, a fictional derivatives clearinghouse in Chicago, after one of its member firms fails to pay. The clearinghouse, the exchange it serves, the failed firm, and every number in the default are invented. The default-management process, the order in which losses are absorbed, the regulations, and the two historical cases are real. Times are Central.</em></p>
+<nav class="toc" aria-label="Scenes">
+<p>Scenes</p>
+<ol>
+<li><a href="#friday-7-31-a-m-one-payment">Friday, 7:31 a.m. One payment</a></li>
+<li><a href="#8-05-a-m-what-they-held">8:05 a.m. What they held</a></li>
+<li><a href="#9-10-a-m-noon">9:10 a.m. Noon</a></li>
+<li><a href="#10-20-a-m-the-customers">10:20 a.m. The customers</a></li>
+<li><a href="#11-00-a-m-the-group">11:00 a.m. The group</a></li>
+<li><a href="#11-30-a-m-hedge-first">11:30 a.m. Hedge first</a></li>
+<li><a href="#saturday-the-order-of-losses">Saturday. The order of losses</a></li>
+<li><a href="#sunday-the-rules-of-the-auction">Sunday. The rules of the auction</a></li>
+<li><a href="#monday-7-00-a-m-nineteen-envelopes">Monday, 7:00 a.m. Nineteen envelopes</a></li>
+<li><a href="#8-00-a-m-arithmetic">8:00 a.m. Arithmetic</a></li>
+<li><a href="#tuesday-what-it-was-for">Tuesday. What it was for</a></li>
+</ol>
+</nav>
+<h2 id="friday-7-31-a-m-one-payment">Friday, 7:31 a.m. One payment</h2>
+<p>Every futures trade in the world has a third party in the middle of it, and almost nobody who trades thinks about that party until the morning it matters.</p>
+<p>When a buyer and a seller agree on a price at an exchange, the trade is immediately torn in two. A clearinghouse steps in and becomes the seller to the buyer and the buyer to the seller. Neither side has to wonder whether the other will pay. Each of them faces the clearinghouse, and the clearinghouse faces everyone.</p>
+<p>That&#x27;s why a stranger will trade with a stranger. It also means that when someone stops paying, the clearinghouse still owes the other side.</p>
+<p>Reggie Vance ran treasury operations at Meridian Clear, which cleared the energy and power contracts of a mid-sized Chicago futures exchange. At 7:30 each morning the clearinghouse collected money from every member whose positions had lost value the day before and paid it to every member whose positions had gained. Twenty-seven firms, four settlement banks, one hour. He&#x27;d watched it complete on time on 2,900 consecutive business days.</p>
+<pre tabindex="0">
+SETTLEMENT CYCLE   Fri 07:31     variation margin, trade date Thu
+MEMBER                    DUE FROM        STATUS
+...
+HARLAN RIDGE  (house)    $45,600,000     NOT CONFIRMED
+HARLAN RIDGE  (cust.)     $3,100,000     CONFIRMED
+...
+26 of 27 members confirmed.   PAY-OUTS DUE 08:30:  $318,400,000</pre>
+<p>One line was still open. Harlan Ridge Commodities, a trading firm that was also a clearing member, owed $45.6 million on its own positions. Its settlement bank hadn&#x27;t confirmed the payment.</p>
+<p>At 7:40 he called the bank. At 7:44 he called Ingrid Solberg, the chief risk officer, who was already in the building.</p>
+<p>&quot;Their bank says it has no instruction and no funds.&quot;</p>
+<p>&quot;Have you spoken to Harlan Ridge?&quot;</p>
+<p>&quot;Their treasurer says the money&#x27;s coming. He says he needs until noon.&quot;</p>
+<p>She was silent for a moment. &quot;We pay out at 8:30 regardless. Draw the liquidity line.&quot;</p>
+<p>That was the first thing the public never saw. The firms that had made money on Thursday were owed $318 million at 8:30, and they&#x27;d get it. Meridian would cover Harlan Ridge&#x27;s missing $45.6 million from its own committed credit facility. The clearinghouse existed to make that payment.</p>
+<h2 id="8-05-a-m-what-they-held">8:05 a.m. What they held</h2>
+<p>Ingrid had Harlan Ridge&#x27;s positions on her screen before Reggie hung up. She&#x27;d been looking at them, with growing discomfort, for two weeks.</p>
+<pre tabindex="0">
+HARLAN RIDGE COMMODITIES   HOUSE ACCOUNT
+PRODUCT     NAT GAS, 10,000 MMBtu per contract
+LONG        38,000  MARCH
+SHORT       38,000  APRIL
+SPREAD      Mar minus Apr
+  two days ago     +$0.42
+  Thu settle       +$0.23
+  now              +$0.19
+INITIAL MARGIN POSTED      $64,000,000
+GUARANTY FUND CONTRIB.      $9,000,000
+SHARE OF OPEN INTEREST     31% of March</pre>
+<p>The firm had made one bet at enormous size. It was long March natural gas and short April, the same quantity of each.</p>
+<p>Gas traders call that spread the widowmaker. March is the last month of winter and April the first of spring. If the winter ends cold, with storage nearly empty, March gas can trade dollars above April. If it ends mild, the premium disappears. On Tuesday the weather models had turned warm for the first half of March. The spread had lost nineteen cents by Thursday&#x27;s settlement.</p>
+<p>Each cent on one contract was $100. On 38,000 contracts, each cent was $3.8 million. Thursday&#x27;s twelve-cent drop alone was the $45.6 million now missing.</p>
+<p>The margin was where it had gone wrong, and Ingrid knew she&#x27;d be explaining it to regulators for a year. Initial margin is the deposit a member posts against future losses. It&#x27;s set by a model that asks how much a position could lose over a day or two in a bad market. A long March position and a short April position mostly cancel, so the model treated the pair as low-risk and charged far less than it would have for either leg alone. That was correct for a firm with five hundred spreads. Harlan Ridge had thirty-eight thousand, nearly a third of the whole market in March. A position that large can&#x27;t be sold at the screen price. The model had no way of knowing that, and the add-on she&#x27;d proposed for concentrated positions was due before the risk committee next month.</p>
+<p>She thought about a Norwegian power trader. In September 2018 a single individual, a clearing member of Nasdaq&#x27;s commodities clearinghouse in Sweden, had been caught in a spread between Nordic and German electricity. When he couldn&#x27;t meet a margin call, the loss beyond his own collateral came to 114 million euros. The clearinghouse&#x27;s own capital covered seven. The other members covered the rest out of their shared default fund, and were told to refill it within two business days. The regulator later fined the clearinghouse. Every risk officer in the industry had read the reports.</p>
+<h2 id="9-10-a-m-noon">9:10 a.m. Noon</h2>
+<p>Harlan Ridge&#x27;s chief executive was on a video call by nine. He had a term sheet, he said, from an investor. He needed until noon.</p>
+<p>Helen Ashworth, Meridian&#x27;s general counsel, had the rulebook open to the page.</p>
+<p>&quot;Our rules say a member that fails to meet a settlement obligation when due may be declared in default. May, not must. The discretion is ours.&quot;</p>
+<p>&quot;And if we wait?&quot; asked Martin Kessel, the chief executive.</p>
+<p>Ingrid answered. &quot;The spread&#x27;s at nineteen. It was twenty-three at the settle. We&#x27;ve lost another $15 million of his position since last night while we&#x27;ve been talking. If the investor is real, waiting until noon costs nothing. If he isn&#x27;t, every cent it falls is a cent that comes out of someone else.&quot;</p>
+<p>&quot;The CFTC?&quot;</p>
+<p>&quot;On the line since 8:15,&quot; Helen said. The Commodity Futures Trading Commission regulates American derivatives clearinghouses, and its rules require one to report immediately when it decides to transfer or liquidate a member&#x27;s positions. &quot;They&#x27;re not directing us. They want to know what we decide and why.&quot;</p>
+<p>Martin gave Harlan Ridge until ten o&#x27;clock, in writing, to produce a wire confirmation, on the condition that it send no orders in the meantime.</p>
+<p>At ten there was no confirmation.</p>
+<pre tabindex="0">
+10:05   NOTICE TO ALL CLEARING MEMBERS
+Meridian Clear has declared Harlan Ridge Commodities LLC
+in default pursuant to Rule 802. Trading access for the
+defaulting member has been terminated. Customer accounts
+are unaffected and will be transferred. The Default
+Management Group has been convened.</pre>
+<h2 id="10-20-a-m-the-customers">10:20 a.m. The customers</h2>
+<p>Harlan Ridge hadn&#x27;t only traded for itself. Like most clearing members it also cleared for customers. It had 140 of them: rural electric cooperatives, a few small gas utilities, some farm businesses hedging fuel. They&#x27;d done nothing wrong, and their positions and their margin were now sitting at a failed firm.</p>
+<p>That morning they were protected by a rule most of them had never read.</p>
+<p>American law requires customer money at a futures firm to be kept separate from the firm&#x27;s own. Meridian went a step further, as the large American clearinghouses do. It collected margin for customer accounts on a gross basis, each customer&#x27;s requirement counted in full and held at the clearinghouse. If the clearing member failed, each customer&#x27;s positions and the margin behind them could be lifted out and moved to a healthy firm. The industry calls that porting.</p>
+<p>Bao Nguyen ran member services and had been on the phone since 8:30 with the two firms most likely to take them.</p>
+<pre tabindex="0">
+HARLAN RIDGE CUSTOMER ACCOUNTS
+Accounts                         140
+Customer margin at Meridian      $212,000,000
+Customer account in default?     NO  (paid in full this morning)
+Receiving members                2 agreed, 1 reviewing
+Target                           complete by Monday open</pre>
+<p>&quot;The customer side paid this morning,&quot; he told Ingrid. &quot;Three-point-one million, on time. It&#x27;s clean. I can move all of it if the receiving firms will take the accounts.&quot;</p>
+<p>&quot;Will they?&quot;</p>
+<p>&quot;Hundred and thirty-one of them, yes, as a block. Nine are too small or too odd and I&#x27;ll have to place them one at a time.&quot;</p>
+<p>One of the nine was a gas utility in Iowa with a hedge it needed to adjust that afternoon. Until its account landed somewhere, it couldn&#x27;t trade. Bao moved it to the top of the list.</p>
+<p>None of the customers&#x27; $212 million could be touched to cover the house account&#x27;s losses.</p>
+<h2 id="11-00-a-m-the-group">11:00 a.m. The group</h2>
+<p>A clearinghouse doesn&#x27;t employ traders. It has no positions on an ordinary day, and so it has nobody whose job is to get out of one.</p>
+<p>The rulebook solved that with a standing arrangement. Each year a handful of member firms nominated experienced traders to a Default Management Group. If a member failed, those people were seconded to the clearinghouse, walled off from their own firms, and put to work for it.</p>
+<p>Three arrived by eleven. Cormac Doyle had traded natural gas for nineteen years at a bank. Yara Hadid ran a power book at a utility&#x27;s trading arm. The third was a risk manager from a commodity merchant. Each signed a confidentiality undertaking and handed over a phone.</p>
+<p>Ingrid put the position on the wall.</p>
+<p>&quot;We own this now. Long 38,000 March, short 38,000 April. We have $64 million of his margin and $9 million of his guaranty fund deposit. He already owes us $45.6 million that he didn&#x27;t pay this morning. So as of last night&#x27;s prices, we have $27.4 million of his money left to absorb whatever happens next.&quot;</p>
+<p>&quot;And since last night?&quot; Cormac asked.</p>
+<p>&quot;Down four cents. About fifteen million.&quot;</p>
+<p>&quot;So twelve million left and it&#x27;s eleven o&#x27;clock.&quot;</p>
+<p>&quot;Yes.&quot;</p>
+<p>Cormac looked at the open interest table. &quot;You can&#x27;t sell this on the screen. The whole March-April spread trades nine thousand a day. If we start offering, everyone will know by lunch what we have and how much, and they&#x27;ll step back and let it come to them.&quot;</p>
+<p>&quot;They already know,&quot; Yara said. &quot;Everybody in gas has known for two weeks who was long that spread.&quot;</p>
+<p>That was the central difficulty, and it was the one that had turned the Swedish default into a nine-figure loss. A clearinghouse closing out a failed member is a forced seller, and the market knows it. It has to sell to the people who&#x27;ll end up paying if the sale goes badly.</p>
+<h2 id="11-30-a-m-hedge-first">11:30 a.m. Hedge first</h2>
+<p>The process has a standard order, the one every major clearinghouse publishes: reduce the risk, then auction what&#x27;s left.</p>
+<p>&quot;We don&#x27;t try to exit today,&quot; Cormac said. &quot;We try to stop it mattering what the spread does over the weekend. Then we auction on Monday with the weather forecast already known.&quot;</p>
+<p>There were pieces of the position that could be laid off quietly. Some of the March length could be sold outright against April length bought, in clips, through three different brokers. Some could be hedged with options. A warm forecast was the risk, so puts on March gas gained when the spread lost.</p>
+<p>By the two o&#x27;clock close they&#x27;d done what the market would bear.</p>
+<pre tabindex="0">
+RISK NEUTRALISATION   Fri close
+Spreads sold in market         9,400    avg +$0.165
+Hedged with options         ~ 6,000    equivalent
+Remaining unhedged            22,600
+Spread at settle                +$0.16
+Cost so far vs Thu settle:
+  on spreads sold               -$6,110,000
+  on remaining 28,600 marked   -$20,020,000
+  option premium, fees          -$3,200,000</pre>
+<p>The spread had settled at sixteen cents, seven below Thursday.</p>
+<p>Ingrid wrote the running total on the glass. Missed payment, $45.6 million. Friday&#x27;s losses and costs, $29.3 million. That was $74.9 million against $73 million of Harlan Ridge&#x27;s resources.</p>
+<p>&quot;We&#x27;re through his money,&quot; she said. &quot;By one-point-nine million. Everything from here is ours, and then theirs.&quot;</p>
+<h2 id="saturday-the-order-of-losses">Saturday. The order of losses</h2>
+<p>The structure that decides who pays is called the default waterfall. Ingrid had drawn it on whiteboards for new board members a dozen times. She&#x27;d never before had to put real numbers on it.</p>
+<pre tabindex="0">
+MERIDIAN CLEAR   DEFAULT WATERFALL   (energy service)
+1  Defaulter&#x27;s initial margin              $64,000,000
+2  Defaulter&#x27;s guaranty fund deposit        $9,000,000
+3  Meridian&#x27;s own capital                  $15,000,000
+4  Guaranty fund, 26 other members        $301,000,000
+5  Assessments on members (callable)      up to 2.75x
+6  Gains haircutting, tear-up              last resort</pre>
+<p>The first two layers belong to the firm that failed. A defaulter pays first, with everything it posted.</p>
+<p>The third is the clearinghouse&#x27;s own money, known in the industry as skin in the game. It&#x27;s deliberately placed ahead of the members. A clearinghouse that sets margins too low to win business should feel it before its members do.</p>
+<p>The fourth is the mutual layer. Every member contributes to a guaranty fund. American rules require a clearinghouse to hold enough to survive the failure of its largest member in extreme but plausible conditions, and the biggest clearinghouses must cover their two largest. Meridian sized its fund for two. This was the part that made clearing a shared enterprise. Twenty-six firms that had never traded with Harlan Ridge stood to lose money because it had failed.</p>
+<p>The fifth and sixth were the layers nobody wanted to discuss. If the fund ran out, the clearinghouse could demand more from the members. If that ran out, it could cut the payments owed to members whose positions had gained since the default, or cancel contracts altogether.</p>
+<p>&quot;We&#x27;re in layer three,&quot; she told the board on a call that afternoon. &quot;One-point-nine million of our fifteen. The question for Monday is how far into four we go.&quot;</p>
+<p>A director asked the question she&#x27;d been expecting. Could they hold the position and wait for a cold snap?</p>
+<p>&quot;No. We&#x27;re a clearinghouse. We have to run a matched book. Every day we hold it, we&#x27;re a trading firm with $300 million of other people&#x27;s money as our stake.&quot;</p>
+<h2 id="sunday-the-rules-of-the-auction">Sunday. The rules of the auction</h2>
+<p>The auction design took most of Sunday, and it mattered more than anything the traders had done on Friday.</p>
+<p>In the Swedish case, only four members had been invited to bid. The first auction failed. The second cleared at a price that critics said was far below what a wider auction would have fetched. Four firms had set the price, and the whole membership shared the loss.</p>
+<p>Meridian&#x27;s rulebook, rewritten after that episode, had three features meant to avoid it.</p>
+<p>Every member active in the product was required to bid. A bid could be bad, but there had to be one.</p>
+<p>The portfolio would be split. The 28,600 spreads still on the book, with the option hedges against them, would be offered in four equal lots, so that a firm could win a quarter without swallowing the whole.</p>
+<p>And the guaranty fund would be used in an order that depended on how each member had bid. The rule was called juniorisation. If the auction produced a loss that reached the mutual fund, the contributions of members who hadn&#x27;t bid, or had bid worst, would be used up first. Members who bid competitively would have theirs used last. Every firm had a direct financial reason to bid as if it wanted to win.</p>
+<p>Helen sent the notice at six in the evening.</p>
+<pre tabindex="0">
+DEFAULT AUCTION NOTICE
+Portfolio      4 lots, each: long 7,150 Mar / short 7,150 Apr
+               plus pro-rata option hedges
+Bidders        all 19 members active in natural gas (mandatory)
+Bid format     one price per lot: amount bidder pays to,
+               or requires from, Meridian to assume the lot
+Bids due       Monday 07:00
+Results        Monday 07:20
+Reference      Friday settle +$0.16
+Juniorisation  per Rule 809</pre>
+<p>The weather models ran at midnight. They stayed warm.</p>
+<h2 id="monday-7-00-a-m-nineteen-envelopes">Monday, 7:00 a.m. Nineteen envelopes</h2>
+<p>The bids arrived as numbers in a secure portal. Each one was negative. At Friday&#x27;s price the lots had no value to transfer, so each bidder named what it would have to be paid to take 7,150 spreads from a forced seller on a warm forecast.</p>
+<p>Cormac had told Ingrid what to expect. &quot;A fair bid is the Friday price less what it costs them to hold and work out of it. Call it five to seven cents a spread. A predatory bid is fifteen.&quot;</p>
+<pre tabindex="0">
+AUCTION RESULTS   07:12
+            BEST BID      2nd BEST     WORST
+LOT A      -$3,560,000   -$3,840,000   -$9,100,000
+LOT B      -$3,620,000   -$3,900,000   -$9,400,000
+LOT C      -$3,730,000   -$4,010,000   -$8,900,000
+LOT D      -$3,960,000   -$4,240,000   -$9,600,000
+WINNING TOTAL            -$14,870,000
+Equivalent concession    about 5.2 cents per spread
+Bids received            19 of 19</pre>
+<p>Four different firms won. The best bids came in a little over five cents a spread, at the tight end of what Cormac had called fair. Two members had bid the worst price in every lot, about thirteen cents. Under the juniorisation rule that would now cost them.</p>
+<p>By 7:20 the positions were on four other firms&#x27; books. Meridian was flat for the first time since Thursday.</p>
+<h2 id="8-00-a-m-arithmetic">8:00 a.m. Arithmetic</h2>
+<p>Ingrid built the final table herself.</p>
+<pre tabindex="0">
+LOSS ON THE DEFAULT
+Missed variation payment, Friday           $45,600,000
+Friday market loss and hedging costs       $29,330,000
+Weekend option decay, Monday unwind         $1,150,000
+Auction, paid to winning bidders           $14,870,000
+TOTAL                                      $90,950,000
+
+WHO PAID
+1  Harlan Ridge initial margin             $64,000,000
+2  Harlan Ridge guaranty fund deposit       $9,000,000
+3  Meridian&#x27;s own capital                  $15,000,000
+4  Other members&#x27; guaranty fund             $2,950,000
+                                           $90,950,000</pre>
+<p>Just under three million dollars had come out of the mutual fund, one percent of it. Under juniorisation, nearly all of that came from the two firms that had bid thirteen cents.</p>
+<p>Meridian had lost its entire $15 million layer. It would have to replace that from retained earnings within the period its rules set, and the members whose deposits had been used would have to top theirs up within two business days.</p>
+<p>Bao reported that 138 of 140 customer accounts had been moved before the open. The Iowa utility had traded on Friday afternoon through its new clearing firm, six hours after the default.</p>
+<p>&quot;It could have been two hundred million,&quot; Martin said.</p>
+<p>&quot;It could have been nothing,&quot; Ingrid said. &quot;If the concentration add-on had been in place in January, he&#x27;d have had to post another forty million, and he&#x27;d have cut the position or paid for it. We set his margin as if he could sell at the screen.&quot;</p>
+<h2 id="tuesday-what-it-was-for">Tuesday. What it was for</h2>
+<p>She wrote the report to the board and the regulator the next day, and put two cases side by side in the first paragraph, because she wanted them to see where Meridian&#x27;s week fell between them.</p>
+<p>In September 2008 the largest swaps clearinghouse in London was told on a Monday morning that Lehman Brothers wouldn&#x27;t be paying. Lehman&#x27;s cleared interest rate swap book was $9 trillion in notional value across 66,390 trades. The clearinghouse seconded traders from its members, hedged the book, split it by currency, and auctioned it. It was finished in three weeks. It used about a third of the margin Lehman had posted. No member lost anything.</p>
+<p>Ten years later, one man&#x27;s position in Nordic power cost the members of a much smaller clearinghouse 107 million euros.</p>
+<p>Lehman&#x27;s book was the bigger of the two by several orders of magnitude, and it was the one that caused no loss. It had been large but balanced, in a market far larger than itself, so it could be hedged and sold. The Norwegian position was small in dollars and enormous relative to its market, and it was auctioned to four bidders.</p>
+<p>Harlan Ridge had been closer to the second kind. Meridian had come through with a loss it could absorb because nineteen firms had been made to bid and seventeen of them had bid honestly.</p>
+<p>Her recommendations ran to four pages. Margin add-ons for any member holding more than ten percent of open interest in a contract month, effective immediately. Intraday margin calls triggered by concentration, not just by price moves. A larger layer of the clearinghouse&#x27;s own capital. A drill, twice a year, in which every member priced a made-up portfolio by seven in the morning.</p>
+<p>At the bottom she put the figure nobody had asked for.</p>
+<p>On Friday at 8:30, twenty-six firms had been paid $318.4 million they were owed, on time and in full, by a clearinghouse that was itself owed $45.6 million it would never collect. On Monday the market had opened as usual.</p>
+<nav class="pager" aria-label="Stories">
+<a rel="prev" href="/finance-college/stories/four-books/">Previous: Four Books</a>
+<a rel="next" href="/finance-college/stories/house-call/">Next: House Call</a>
+<a href="/finance-college/stories/">All stories</a>
+</nav>
+<footer class="notice">These stories are fiction. The people, firms, trades and prices are invented to show how things happen in markets. Real exchanges, companies, rules and past events appear as background. Nothing here is financial advice.<small class="fees">* Fees and costs in these stories are fictional.</small></footer>
+</article>
+</div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; 2026 Rook Dynamics LLC</div>
+    <ul class="plain">
+      <li><a href="/finance-college/">Finance College</a></li>
+      <li><a href="/finance-college/support/">Support</a></li>
+      <li><a href="/finance-college/terms/">Terms</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="/finance-college/assets/fc.js"></script>
+</body>
+</html>

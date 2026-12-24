@@ -1,0 +1,30 @@
+/* Story pages. Written by tools/build_stories_site.py; edit it there. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+/* iOS only: makes rem follow the Larger Text setting. */
+@supports (-webkit-touch-callout:none){html{font:-apple-system-body}}
+.single.reading{padding:56px 0 72px}
+.story{max-width:66ch;margin:0 auto;font-size:1.0625rem;line-height:1.7;overflow-wrap:break-word}
+.single .story h1{font-size:clamp(2.4rem,7vw,3.5rem)}
+.single .story h2{font-size:1.875rem;line-height:1.15;margin:2.4em 0 .7em;scroll-margin-top:96px}
+.story p{margin:0 0 1.1em}
+.story .kicker{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 .6em}
+.story .setting{color:var(--ink-2)}
+.story blockquote{margin:1.4em 0;padding:.2em 0 .2em 1em;border-left:3px solid var(--accent);color:var(--ink-2)}
+.story blockquote p{margin:0 0 .5em}
+.story blockquote p:last-child{margin:0}
+.story ul.items{margin:0 0 1.1em;padding-left:1.2em}
+.story ul.items li{margin:0 0 .6em}
+.story pre{margin:1.4em 0;padding:14px 16px;overflow-x:auto;-webkit-overflow-scrolling:touch;background:var(--bg-2);border:1px solid var(--line);border-radius:var(--r);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.8125rem;line-height:1.5;overflow-wrap:normal}
+.story .notice{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:9px;padding:14px 16px;font-size:.9375rem;color:var(--ink-2)}
+.story footer.notice{margin-top:2.5em;font-size:.8125rem}
+.story .toc{margin:2em 0;padding:1em 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story .toc p{font-weight:700;margin:0 0 .4em}
+.story .notice .fees{display:block;margin-top:.6em;font-size:.8125rem;color:var(--ink-3)}
+.story .toc ol{margin:0;padding-left:2em}
+.story .toc a,.story .pager a{display:inline-block;padding:.3em 0}
+.story .pager{display:flex;flex-direction:column;gap:.4em;margin-top:3em;padding-top:1em;border-top:1px solid var(--line)}
+.story .list{list-style:none;margin:2em 0 0;padding:0}
+.story .list li{display:flex;gap:.8em;padding:1em 0;border-top:1px solid var(--line)}
+.story .list .number{min-width:1.6em;color:var(--ink-3)}
+.story .list a,.story .list b{display:block;font-weight:700;font-size:1.125rem}
+.story .list span span{display:block;color:var(--ink-3);font-size:.9375rem}

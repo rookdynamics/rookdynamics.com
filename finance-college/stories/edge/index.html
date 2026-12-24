@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Edge &mdash; Finance College</title>
+<meta name="description" content="Fiction. Edge, a story from Realistic Finance Fiction (Prop Options MM).">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/finance-college/assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/finance-college/assets/fc.css">
+<link rel="stylesheet" href="/finance-college/stories/stories.css">
+<script>(function(){var t=null;try{t=localStorage.getItem('rd-theme');}catch(e){}if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}})();</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/finance-college/"><img src="/finance-college/assets/icon.png" alt="" width="40" height="40"><b>Finance College</b></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+    <button class="theme-btn" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <label for="nav-toggle" class="menu-btn" aria-hidden="true"><span></span><span></span><span></span></label>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="/finance-college/#inside">What's inside</a></li>
+        <li><a href="/finance-college/#how">How it works</a></li>
+        <li><a href="/finance-college/stories/" aria-current="page">Fiction</a></li>
+        <li><a href="/finance-college/privacy/">Privacy</a></li>
+        <li><a href="/finance-college/terms/">Terms</a></li>
+        <li><a class="btn btn-dark" href="/finance-college/support/">Get support</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="single reading">
+<div class="wrap">
+<article class="story">
+<p class="kicker">Fiction</p>
+<h1>Edge</h1>
+<p class="setting"><em>One Wednesday at Ostrander Trading, a fictional partner-owned proprietary trading firm in Chicago. The firm, its people, and its numbers are invented. The exchanges, data centers, rules, products, and published statistics are real.</em></p>
+<nav class="toc" aria-label="Scenes">
+<p>Scenes</p>
+<ol>
+<li><a href="#5-50-a-m-the-path">5:50 a.m. The path</a></li>
+<li><a href="#6-30-a-m-nine-owners">6:30 a.m. Nine owners</a></li>
+<li><a href="#7-05-a-m-a-beautiful-chart">7:05 a.m. A beautiful chart</a></li>
+<li><a href="#7-40-a-m-one-name-only">7:40 a.m. One name only</a></li>
+<li><a href="#8-30-a-m-the-surface">8:30 a.m. The surface</a></li>
+<li><a href="#9-40-a-m-reject">9:40 a.m. Reject</a></li>
+<li><a href="#10-52-a-m-fade">10:52 a.m. Fade</a></li>
+<li><a href="#11-30-a-m-tucson">11:30 a.m. Tucson</a></li>
+<li><a href="#12-20-p-m-whose-clock">12:20 p.m. Whose clock</a></li>
+<li><a href="#12-50-p-m-ten-minutes">12:50 p.m. Ten minutes</a></li>
+<li><a href="#1-00-p-m-the-statement">1:00 p.m. The statement</a></li>
+<li><a href="#3-00-p-m-expiry">3:00 p.m. Expiry</a></li>
+<li><a href="#3-30-p-m-proving-it">3:30 p.m. Proving it</a></li>
+<li><a href="#4-30-p-m-the-monitor">4:30 p.m. The monitor</a></li>
+</ol>
+</nav>
+<h2 id="5-50-a-m-the-path">5:50 a.m. The path</h2>
+<p>Sol Pichler had three things open before his coat was off: the National Weather Service radar loop for the Ohio Valley, a latency histogram, and a table of thirty-one rows, one for each radio hop between Illinois and New Jersey.</p>
+<p>The table was the one he cared about. Each row showed a tower pair, a frequency, and a received signal level in dBm, updated every second. On a clear morning the numbers sat in a narrow band around minus forty. When rain crossed a hop, that row&#x27;s number sank, and if it sank past about minus seventy the radios on either end lost each other.</p>
+<p>Ostrander lived on a geographic accident. The E-mini S&amp;P 500 future, the most heavily traded stock index contract in the world, matches in the CME&#x27;s Globex engines in a data center in Aurora, Illinois, thirty-five miles west of the Loop. Nearly everything the future is priced against matches in northern New Jersey: Nasdaq in Carteret, the New York Stock Exchange in Mahwah, and Cboe&#x27;s stock and options exchanges in the Equinix NY5 building in Secaucus. That last one surprises people. Cboe&#x27;s trading floor is in downtown Chicago, but the computer that matches S&amp;P 500 index options sits beside the New Jersey Turnpike.</p>
+<p>So a firm that quotes index options and hedges them with futures has its two halves seven hundred miles apart, and every price change in one has to reach the other. Light in glass fiber covers the round trip in eleven or twelve milliseconds. Microwave through open air does it in about eight, because air slows a signal less than glass does and towers can follow a straighter line than a cable trench. Ostrander didn&#x27;t own towers. It leased bandwidth on a commercial network of the kind McKay Brothers has sold since 2012, and it paid more for those few megabits each month than for its entire office lease.</p>
+<p>The radar showed a line of storms from Indianapolis to Fort Wayne, moving east at thirty knots. Sol laid the tower path over it.</p>
+<p>&quot;Hops fourteen through nineteen take rain between ten-thirty and eleven,&quot; he typed into the firm-wide channel. &quot;Expect a fade. Fiber failover is tested and standing by.&quot;</p>
+<h2 id="6-30-a-m-nine-owners">6:30 a.m. Nine owners</h2>
+<p>The partners met at a standing table by the kitchen, because Walt Ostrander believed chairs made meetings longer.</p>
+<p>There were nine of them, and the firm&#x27;s trading capital, a little over four hundred million dollars, was theirs. Ostrander had no fund and no investors. It took no customer orders and managed nobody&#x27;s retirement. When the firm made money, nine people and a bonus pool got richer. When it lost, the same nine people were poorer by the end of the day.</p>
+<p>Nearly everything else about the place followed from that. It had no sales force, because it had nothing to sell. It didn&#x27;t advertise. Its risk limits were stricter than a bank&#x27;s, because nobody at the table was betting with other people&#x27;s money. And since it had no outside shareholders to pay, it could spend on engineers at a rate that made recruiters at software companies complain.</p>
+<p>Legally it was a registered broker-dealer, a Trading Permit Holder at Cboe, and a member firm at CME. Those memberships came with minimum capital requirements, licensing exams for anyone who touched an order, recorded communications, and an annual certification, signed by Walt personally, that the firm&#x27;s pre-trade risk controls worked.</p>
+<p>Walt had started in 1989 in a blue jacket in the S&amp;P 100 options pit. He still read position reports the way he&#x27;d read a trading card, top to bottom, out loud.</p>
+<p>&quot;Fed at one. Presser at one-thirty. Renee, where are we?&quot;</p>
+<p>Renee Castillo ran trading. Four desks reported to her: index options, single-stock options, ETF arbitrage, and futures. A desk at Ostrander was eight to fifteen people who sat together: two or three traders, a few researchers, and the developers who built that desk&#x27;s systems.</p>
+<p>&quot;Index desk is short gamma in today&#x27;s expiry and long it in next Friday&#x27;s,&quot; she said. &quot;Retail&#x27;s been buying same-day calls and puts into the announcement all week and we&#x27;ve been the ones selling them. If the index sits still this afternoon, we collect about nine hundred thousand in decay. If it runs, we pay to chase it.&quot;</p>
+<p>&quot;Tom.&quot;</p>
+<p>Tom Okonkwo, the risk officer, turned his laptop around. The screen held a grid of seventy-two cells, twelve columns by six rows, shaded from green through red. Each column was a move in the S&amp;P 500, from down five percent to up five. Each row was a shift in implied volatility. Every night his systems repriced every position the firm held under all seventy-two combinations, and the grid was the result.</p>
+<p>&quot;Worst cell that I think is plausible for a Fed day is here.&quot; He pointed at dark orange. &quot;Index gaps two percent in under a minute, volatility up ten points. We&#x27;re down six-point-one million before the hedges catch up. Your limit for a single-day firm loss is fifteen.&quot;</p>
+<p>Walt looked at the cell, then at the bottom-left corner, which was a deeper red and said thirty-one million.</p>
+<p>&quot;That one&#x27;s a crash,&quot; Tom said. &quot;Down five with vol up twenty. We hold far out-of-the-money puts against it. They cost us about forty thousand a day and they&#x27;ve expired worthless for three years.&quot;</p>
+<p>&quot;Keep buying them,&quot; Walt said.</p>
+<h2 id="7-05-a-m-a-beautiful-chart">7:05 a.m. A beautiful chart</h2>
+<p>Mira Banerjee had rehearsed this twice in the elevator.</p>
+<p>She was two years into the job, a quantitative researcher on the ETF desk, with a doctorate in applied math and a result she hadn&#x27;t slept well on for a week. She put it on the wall screen in the research room: a line rising from lower left to upper right with almost no wobble in it.</p>
+<p>&quot;The signal is order book imbalance in the E-mini,&quot; she said. &quot;At every update I take the resting size on the best bid against the best offer, weighted across the top five levels. When it tilts hard one way, SPY reprices in the same direction a moment later. Three years of data. It&#x27;s profitable on ninety-four percent of days. Sharpe ratio of eleven.&quot;</p>
+<p>SPY is the largest ETF that tracks the S&amp;P 500. It trades in New Jersey.</p>
+<p>Ilan Dror, the head of research, had been at Ostrander for fourteen years and had seen perhaps two hundred charts shaped like this one. Four of them had been real.</p>
+<p>Every idea at the firm went through the same pipeline. A hypothesis became a signal. The signal went through a backtest, a replay of recorded history that asked what would have happened if the firm had traded on it. Survivors ran in simulation beside the live market for weeks, generating imaginary orders. Survivors of that traded real money at a size too small to matter. Then, slowly, the size came up. At each stage most things died, and Ilan regarded that as the pipeline working.</p>
+<p>&quot;What&#x27;s the holding period?&quot;</p>
+<p>&quot;Under ten milliseconds.&quot;</p>
+<p>&quot;And the two data sets. Where do the timestamps come from?&quot;</p>
+<p>&quot;Each record carries one.&quot;</p>
+<p>&quot;Whose clock?&quot;</p>
+<p>Mira opened her mouth and closed it.</p>
+<p>Ilan turned to Pete Novak, who sat in the corner with a sandwich at seven in the morning. Pete was the data engineer. He owned the archive: every quote and trade from every market the firm touched, captured off the wire at the data centers and stored with nanosecond timestamps. The options feed alone, the consolidated OPRA stream from all the U.S. options exchanges, now ran past two hundred billion messages on a busy day.</p>
+<p>&quot;E-mini and SPY, the capture she used,&quot; Ilan said. &quot;Tell us which clock stamped which.&quot;</p>
+<p>&quot;Give me till lunch,&quot; Pete said.</p>
+<h2 id="7-40-a-m-one-name-only">7:40 a.m. One name only</h2>
+<p>Andre Bishop&#x27;s screen showed two columns labeled CONTROL and CANARY, and for the moment the second one was empty.</p>
+<p>Researchers decided what the firm should do. Quant developers like Andre wrote the code that did it, in C++, against a live exchange, where a mistake would cost real money. This morning he was shipping version 4.12 of the single-stock options quoter. It handled a kind of order the exchanges had recently introduced, and it had passed eleven hundred automated tests and a week in simulation.</p>
+<p>None of that entitled it to trade everything. Under the firm&#x27;s release process, 4.12 would start the day quoting options on exactly one stock, a regional bank chosen because its options were liquid enough to produce data and cheap enough that an error would be small. Version 4.11 would go on handling the other nine hundred names. The dashboard would compare the two all morning: fill rates, edge captured, messages sent, rejects. If the canary looked like the control by noon, 4.12 would take ten more names tomorrow.</p>
+<p>The process existed because of one morning in 2012, and every engineer on the floor could recite it. On August 1 of that year Knight Capital, then the largest trader of U.S. stocks, put new code on seven of its eight order-routing servers and missed the eighth. Old code on that machine woke up when the market opened. In forty-five minutes it sent more than four million orders while trying to fill 212 customer orders, and Knight lost about $460 million. Its own systems had sent ninety-seven emails flagging an error before the open. Nobody had been assigned to read them. The firm was sold within months.</p>
+<p>The SEC later made Knight the first firm it penalized under Rule 15c3-5, the market access rule. The rule says a broker-dealer with a direct line to an exchange must run pre-trade risk controls of its own, under its own exclusive control, built to stop orders that are erroneous or that would breach preset credit and capital limits.</p>
+<p>At Ostrander that meant a piece of software called the gateway, and the gateway belonged to Tom. Every order from every strategy passed through it on the way out. It checked each one against a maximum size, a maximum resulting position, a price band around the current market, and a ceiling on messages per second. It did this in about two microseconds. No trader could turn it off, and neither could Renee or Walt.</p>
+<p>Andre clicked the button. The CANARY column began to fill.</p>
+<h2 id="8-30-a-m-the-surface">8:30 a.m. The surface</h2>
+<p>When S&amp;P 500 options opened at 8:30, Kat Morales had bids and offers in roughly fourteen thousand different option series and had typed none of them.</p>
+<p>She had six monitors, and Eli Brandt, ten weeks into the firm&#x27;s trainee class, had been told to learn what each one was for.</p>
+<p>&quot;Top left,&quot; Kat said, without looking away. &quot;That&#x27;s the surface.&quot;</p>
+<p>It was a set of curves, one per expiration date, forty-three of them. Each curve plotted implied volatility against strike price and sagged in the middle like a slack rope, higher on the left where the crash-protection puts lived. Orange dots were the market&#x27;s prices. A blue line ran through them. The blue line was hers.</p>
+<p>&quot;The dots are what everyone else thinks. The line is what we think. The quoter prices every option off my line, then bids a little under and offers a little over. If I&#x27;m right and the dots are wrong somewhere, we lean into that spot. If I&#x27;m wrong, somebody finds it within the hour.&quot;</p>
+<p>&quot;Bottom left?&quot;</p>
+<p>&quot;Risk.&quot; Four numbers in large type, each broken out by expiration beneath. &quot;Delta is how much we make or lose per point in the index. The machine keeps that near zero by itself. Gamma is how fast delta changes. We&#x27;re short it today, which means every move hurts and stillness pays. Vega is our exposure to implied volatility. Theta is what we collect per day if nothing happens. That&#x27;s the nine hundred thousand Renee mentioned.&quot;</p>
+<p>The top-right screen was the one she watched most. It listed every fill as it happened: time, series, size, price, and three more columns that filled in afterward.</p>
+<p>&quot;Watch one,&quot; she said.</p>
+<p>A line appeared. Someone had bought three of the 6,850 calls expiring that afternoon at $4.20. Ostrander&#x27;s fair value at that instant had been $4.15.</p>
+<p>&quot;We sold at four-twenty something we think is worth four-fifteen. Five cents of edge, times the hundred-dollar multiplier, times three contracts. Fifteen dollars.&quot;</p>
+<p>&quot;That&#x27;s it?&quot;</p>
+<p>&quot;That&#x27;s it, two hundred thousand times a day. Now the other columns.&quot;</p>
+<p>They filled in one at a time: the option&#x27;s fair value one second after the trade, ten seconds after, a minute after. All three stayed within a cent of $4.15.</p>
+<p>&quot;Those are markouts. They tell me who we traded with. That was probably someone on a phone app. The price didn&#x27;t move after they bought, so they didn&#x27;t know anything. Now this one.&quot; She pointed four lines up. A fill for two hundred contracts. One second later the fair value had moved eleven cents against her. &quot;That was somebody faster than us, or smarter. They saw the future tick in Aurora before our quote in Secaucus could react and they lifted us. We lost twenty-two hundred dollars on that trade in one second. My whole job is keeping the first kind of fill bigger than the second.&quot;</p>
+<p>&quot;And the hedge? When you sold those three calls?&quot;</p>
+<p>&quot;The quoter didn&#x27;t hedge three calls. It netted them against everything else that filled in the same few milliseconds, and when the leftover delta crossed a threshold it sold E-minis in Aurora. One E-mini is fifty dollars a point. One of these options is a hundred dollars a point times its delta. The machine does the arithmetic.&quot;</p>
+<p>The product in front of her had changed completely in four years. Cboe had filled in the calendar until there was an S&amp;P 500 expiration every trading day, and options that expired the same day they traded, known as zero-days-to-expiry, had grown to about two-thirds of all volume in the product. Something like half of that came from retail accounts. The options settle in cash against the index&#x27;s closing value, and nobody is ever delivered shares. At three o&#x27;clock the expiring series stop trading, and overnight they turn into a single cash amount.</p>
+<p>A voice came out of the speaker on her desk. &quot;Kat. Paper&#x27;s showing a five-thousand lot, Jan sixty-five hundred, sixty-two hundred put spread. He wants a two-sided market.&quot;</p>
+<p>Two Ostrander traders stood eleven blocks away on Cboe&#x27;s floor, on the seventh story of the Board of Trade Building, in the S&amp;P pit. About a sixth of the product&#x27;s volume still traded there by open outcry. It was mostly big, awkward orders, the kind a broker preferred to show to a crowd of faces.</p>
+<p>Kat glanced at the surface, then at her vega. &quot;Forty-one ten at forty-two thirty, a thousand up. Tell him I&#x27;m better for size if he&#x27;s a seller.&quot;</p>
+<h2 id="9-40-a-m-reject">9:40 a.m. Reject</h2>
+<p>A tile in the corner of Tom&#x27;s wall display went from grey to red, and a tone sounded that the whole floor had been trained to recognize.</p>
+<p>GATEWAY REJECT: MAX ORDER QTY. Count: 312. Elapsed: 0.9 seconds. Source: SSO-QUOTER-4.12. Symbol: one.</p>
+<p>Each rejected message had tried to quote a hundred contracts where the strategy was configured for ten. None had left the building. After the two-hundredth reject in a rolling second, the gateway had done what it was built to do without consulting anyone. It disabled the strategy, sent a mass cancel for its resting quotes through Cboe&#x27;s purge port, and paged Andre.</p>
+<p>Andre was already standing. &quot;It&#x27;s mine. Rolling back to 4.11 on that name.&quot;</p>
+<p>&quot;Positions?&quot; Tom asked.</p>
+<p>&quot;Flat in the name. Nothing got out.&quot;</p>
+<p>There were two more fences behind the one that had caught it. Cboe runs its own check on every market maker, the Quote Risk Monitor, which pulls a firm&#x27;s quotes and locks its logins if too much trades in too short a time. Behind that stood the clearing firm, which held a kill switch of its own. Tom had never needed either and intended to keep it that way.</p>
+<p>It took Andre twenty minutes. In 4.11, the configuration file gave quote size in contracts. In 4.12 he had changed the field to mean multiples of a base clip of ten, so the engine could scale size by volatility. The production file still said 10. The test file had been written fresh for the new version and said 1.</p>
+<p>Renee came by. &quot;Write it up for Thursday. I don&#x27;t care whose line it was. I want to know which test should have loaded the production config and why it didn&#x27;t.&quot;</p>
+<h2 id="10-52-a-m-fade">10:52 a.m. Fade</h2>
+<p>Row sixteen in Sol&#x27;s table read minus fifty-eight, then minus sixty-six. Row seventeen followed it down.</p>
+<p>At 10:52:07 both went blank, and the latency histogram on his other screen jumped. It had been a single spike at 3.98 milliseconds. Now it had a second spike at 5.6.</p>
+<p>&quot;Microwave&#x27;s down. We&#x27;re on fiber. One-point-six milliseconds slower each way.&quot;</p>
+<p>On the ETF desk, Dmitri Volkov watched his strategy take the news without any help from him. It traded SPY and a dozen other index funds in New Jersey against the E-mini in Aurora, buying whichever was momentarily cheap and selling the other. Its entire edge was arriving before the price difference closed. The moment the path latency changed, the strategy cut its order sizes by eighty percent and widened the gap it demanded before it would act.</p>
+<p>Eli had drifted over. &quot;It still works on fiber, though. Why not keep trading?&quot;</p>
+<p>&quot;Because somebody out there has a tower path that&#x27;s dry right now. They see Aurora move a millisecond and a half before we do. If we keep quoting full size, the only trades we win are the ones they looked at and passed on.&quot; Dmitri shrugged. &quot;Those are bad trades. You get them all, and you lose on them.&quot;</p>
+<p>Across the floor, Kat&#x27;s quoter had made the same adjustment for the same reason. Its picture of the future was now staler than its competitors&#x27;, so it widened every index option quote by a third.</p>
+<p>&quot;How long?&quot;</p>
+<p>Sol answered from his desk. &quot;Cell&#x27;s twenty miles wide. Forty minutes, give or take.&quot;</p>
+<p>Dmitri looked at his calendar. He had an interview at eleven-thirty and, for once, nothing better to do.</p>
+<h2 id="11-30-a-m-tucson">11:30 a.m. Tucson</h2>
+<p>Joan Feeney&#x27;s whiteboard had a funnel drawn on it with numbers at each narrowing: 11,400 applications; 2,900 invited to the online assessment; 610 passed it; 190 first interviews; 71 second interviews; 38 invited to Chicago; 19 offers. Fourteen seats.</p>
+<p>Joan ran recruiting. The firm had no product and no customers, and its code was replaceable, so she considered hers the one department that decided what Ostrander would be in ten years. The big firms in the business reported taking fewer than one applicant in two hundred. They paid summer interns close to six thousand dollars a week, with housing, mostly to get a ten-week look at them before anyone else could.</p>
+<p>Every stage of the funnel before the last was remote, and that was by design. The first gate was arithmetic: eighty questions in eight minutes with no calculator and a penalty for wrong answers, a format Optiver made famous and half the industry copied. Next came forty minutes of probability problems. Two video interviews with working traders followed. Only the final round happened in person.</p>
+<p>The woman on Dmitri&#x27;s screen sat in a spare bedroom with a road bike hanging on the wall behind her. Imani Clarke was twenty-four, a mechanical engineer at a mining equipment maker in Tucson, and she had finished the arithmetic with fifty seconds left.</p>
+<p>&quot;I roll one die,&quot; Dmitri said. &quot;You get the number in dollars. If you don&#x27;t like it you can roll again, once, but then you&#x27;re stuck with the second roll. What&#x27;s it worth to play?&quot;</p>
+<p>She talked while she thought. He needed her to. &quot;One roll is worth three-fifty. So I&#x27;d keep a four, five, or six and reroll anything lower. Half the time I keep an average of five. Half the time I&#x27;m back to three-fifty. Four twenty-five.&quot;</p>
+<p>&quot;Make me a market.&quot;</p>
+<p>&quot;Four-ten bid, at four-forty.&quot;</p>
+<p>&quot;Sold. You bought at four-ten. Now I&#x27;ll tell you something. I&#x27;ve watched this particular die for an hour. Do you still like your position?&quot;</p>
+<p>A pause. &quot;No. You hit my bid the second I showed it, and you knew something I didn&#x27;t. I should have asked myself why you were in such a hurry.&quot; She frowned. &quot;What should I have done?&quot;</p>
+<p>&quot;What you just did, about four seconds sooner.&quot; He made a note. He&#x27;d expected her to get the arithmetic right. The note was about how she took the news that she&#x27;d been picked off.</p>
+<p>Twenty minutes later he asked whether she had questions. She had two.</p>
+<p>&quot;Can this job be done from Arizona?&quot;</p>
+<p>&quot;A trading seat, no. Traders here are in the office five days. Researchers and developers get two days at home, and we have a handful of senior engineers who are fully remote in other states.&quot; He counted reasons on his fingers. &quot;We&#x27;re a broker-dealer, so every place a registered person works has to be recorded and supervised. FINRA only created a category for supervising from a home office in 2024. There&#x27;s security: our code is the business. But the real reason is that nobody learns this from a manual. You learn it sitting next to someone for a year while they explain why they just did what they did.&quot;</p>
+<p>&quot;Understood. Second question. I already trade for a prop firm. I want to know whether that counts.&quot;</p>
+<p>Dmitri had been waiting for this. Half the candidates under thirty raised it now, and most of them had no idea that the phrase covered three unrelated businesses.</p>
+<p>&quot;Tell me exactly how it works. Pretend I&#x27;ve never heard of it.&quot;</p>
+<p>&quot;It&#x27;s Topstep. I paid a hundred and forty-nine dollars a month for what they call the Trading Combine. That&#x27;s a simulated account with a hundred and fifty thousand dollars of buying power, trading CME futures at live prices. To pass, I had to make nine thousand dollars without my balance ever falling forty-five hundred below its best end-of-day mark, and no single day could be more than half the target. I blew the loss limit twice. The third month I passed.&quot;</p>
+<p>&quot;And then?&quot;</p>
+<p>&quot;Then I paid an activation fee and they moved me into what they call an Express Funded Account.&quot;</p>
+<p>&quot;Whose money is in it?&quot;</p>
+<p>&quot;Nobody&#x27;s. That&#x27;s the part people get wrong, and the name doesn&#x27;t help. It&#x27;s the same simulator. No order of mine reaches the exchange. What changes is that when the simulator says I&#x27;m up and I&#x27;ve met the payout conditions, Topstep wires me ninety percent of that figure in actual dollars, out of their own pocket. I&#x27;ve been paid twice.&quot;</p>
+<p>&quot;So &#x27;funded&#x27; means they&#x27;ll pay you. It doesn&#x27;t mean you&#x27;re trading capital.&quot;</p>
+<p>&quot;Right. There&#x27;s a third stage where the orders are real. They call it Live Funded. Their own disclosure says fewer than one in a hundred Express traders got there last year.&quot;</p>
+<p>&quot;I&#x27;ve read it,&quot; Dmitri said. &quot;About one evaluation in six gets passed. Around half the people who keep trying pass eventually. A third of the ones who reach your stage ever receive a payout. They deserve credit for publishing that. Most of their competitors don&#x27;t.&quot;</p>
+<p>&quot;You think it&#x27;s a racket.&quot;</p>
+<p>&quot;I think it&#x27;s a product, and a fairly honest one if you read the page. You pay a subscription for practice under hard rules with a prize at the end. Most of the firm&#x27;s income is the subscriptions. That&#x27;s fine. A gym makes its money the same way.&quot; He leaned back. &quot;It does tell me something about you. You can hold a loss limit when it&#x27;s costing you, and plenty of people with better degrees than yours can&#x27;t. What it can&#x27;t tell me is whether you&#x27;d make money here. A simulator fills you at the screen price every time, and it never puts you up against a trader who knows more than you do. In the real market that happens all day.&quot;</p>
+<p>&quot;There&#x27;s a third kind, isn&#x27;t there? A guy I went to school with trades stocks from his apartment in Denver for a firm in New York.&quot;</p>
+<p>&quot;That&#x27;s the old model, and it&#x27;s the real remote version of this job. The firm is a registered broker-dealer. His orders go to actual exchanges. He&#x27;ll have passed two exams: the SIE, seventy-five questions, which anyone can sit, and the Series 57, fifty questions, which you can only take with a firm sponsoring you. And he&#x27;ll have put in a capital contribution. Seventy-five hundred dollars is a typical minimum. It&#x27;s locked up for a year and his losses come out of it first.&quot;</p>
+<p>&quot;He pays to work there.&quot;</p>
+<p>&quot;He posts collateral, and he gets something for it. He trades with the firm&#x27;s leverage, not a retail margin account&#x27;s. Until this June that also got him around the pattern day trader rule, the old twenty-five-thousand-dollar minimum for day trading in a retail account. FINRA has since replaced it with intraday margin standards. He keeps most of what he makes after software and data fees. A risk manager a thousand miles away watches his account and can flatten it with one click. It&#x27;s one person with a screen and his own judgment, and some people earn a good living at it for decades.&quot;</p>
+<p>&quot;And here?&quot;</p>
+<p>&quot;Here nobody trades alone. You&#x27;d put in no money. You&#x27;d draw a salary from the first day, around two hundred thousand, plus a bonus that depends on the firm&#x27;s year and your desk&#x27;s. You&#x27;d spend three months in a classroom and a simulator before you touched an order, and when you did touch one it would be a parameter on a machine that forty people built. The job is building the machine.&quot;</p>
+<p>He ended the call at 12:10 and sent Joan four words: <em>Bring her to Chicago.</em></p>
+<p>Joan&#x27;s reply to Imani went out within the hour. It offered two dates in January, with flights and a hotel booked by the firm. The on-site would be five interviews and a trading game played against other candidates, and there&#x27;d be lunch with the current trainee class. She added one suggestion: download Figgie, the card game Jane Street invented to teach trading and later released as a free app. Four players, forty cards, four-minute rounds of shouting bids and offers. Ostrander&#x27;s version was different, but the instincts carried over.</p>
+<h2 id="12-20-p-m-whose-clock">12:20 p.m. Whose clock</h2>
+<p>Pete walked over to Mira&#x27;s desk with his laptop. He usually sent a message, so she knew before he spoke.</p>
+<p>&quot;The E-mini records are stamped by CME&#x27;s matching engine in Aurora, at the instant each event happened. The SPY records are stamped by our capture server in Carteret, at the instant each packet arrived. Both clocks are good. They&#x27;re GPS-disciplined and they agree to within a hundred nanoseconds.&quot;</p>
+<p>&quot;So what&#x27;s wrong?&quot;</p>
+<p>&quot;They&#x27;re seven hundred miles apart, and your backtest joined the two files on timestamp as if they were in the same room.&quot;</p>
+<p>It took her about two seconds, and then she put her forehead on the desk.</p>
+<p>The backtest had let her strategy, sitting in New Jersey, act on an event in Illinois at the instant it occurred. In reality the news of that event needed four milliseconds to cross the country on the fastest radio anyone had built. Her signal hadn&#x27;t predicted SPY. It had simply read tomorrow&#x27;s newspaper. Futures lead the ETF by a few milliseconds every day, and a dozen firms with microwave links spent fortunes fighting over exactly that gap.</p>
+<p>She shifted the E-mini data forward by the true path latency and reran three years. It took eleven minutes. Ninety-four percent of days became fifty-six. Once she subtracted exchange fees and the cost of crossing the spread, the line on the chart was nearly flat.</p>
+<p>Ilan read it standing behind her.</p>
+<p>&quot;That&#x27;s how most of them end. You found out in a week and it cost us nothing, which I count as a good outcome.&quot; He pointed at a faint upward drift in one corner of a table. &quot;What&#x27;s that?&quot;</p>
+<p>&quot;A small effect in the Russell 2000 pair, at a longer horizon. Half a second. It might be noise.&quot;</p>
+<p>&quot;It might. Put it in simulation for a month and let the market tell you.&quot;</p>
+<h2 id="12-50-p-m-ten-minutes">12:50 p.m. Ten minutes</h2>
+<p>Row sixteen came back at 12:34, row seventeen a minute later. Sol watched the histogram collapse to a single spike and said &quot;Microwave&#x27;s up&quot; to a room that had already seen its strategies resize themselves.</p>
+<p>At 12:50 Kat changed one number on her quoter panel, a field labeled WIDTH MULT, from 1.0 to 3.0, and cut SIZE MULT to 0.4. Fourteen thousand quotes moved apart and shrank.</p>
+<p>&quot;You can just do that?&quot; Eli asked.</p>
+<p>&quot;Within limits. She&#x27;s watching them.&quot;</p>
+<p>Nadia Haddad, the compliance officer, had a dashboard of her own. Ostrander was an appointed market maker in S&amp;P 500 options, which bought it lower fees and certain trading privileges. The price was an obligation. Cboe requires a market maker to keep continuous two-sided quotes in at least sixty percent of its appointed series with nine months or less to run, for at least ninety percent of the time it is quoting, and checks the arithmetic monthly. Nadia&#x27;s top line showed the month to date: 97.2 percent. Kat could step back before the Fed. She wasn&#x27;t allowed to leave the market.</p>
+<p>Staying in cost money too. The exchange had begun billing market makers who pulled their index quotes in bulk too often relative to the volume they actually provided. Cancelling everything had once been free, and now it showed up on the bill.</p>
+<p>Nadia&#x27;s second screen was a queue of surveillance alerts, most of which she closed within a minute. With thirty-odd strategies trading the same products, two of them could end up on opposite sides of the same trade, and exchange rules treat a firm trading with itself as a possible wash trade. The exchanges offer a fix. At CME, every Ostrander order carried the same self-match prevention ID, and when two orders with that ID were about to meet, Globex cancelled the resting one. Nadia&#x27;s software confirmed that every strategy was sending the tag. It also looked for something worse: clusters of orders placed and cancelled within milliseconds on one side of a market while the firm traded on the other. To a regulator that pattern is spoofing, whatever the firm intended. She had found it twice in six years. Both times it was a bug, and both times she had filed the report herself before anyone asked.</p>
+<h2 id="1-00-p-m-the-statement">1:00 p.m. The statement</h2>
+<p>The Federal Reserve releases its policy statement at exactly two o&#x27;clock Eastern. In Chicago that&#x27;s one.</p>
+<p>At 12:59:58 the floor was quiet and every screen was still.</p>
+<p>At 1:00:00 the rate was unchanged. The fourth paragraph was the same as last time except for one sentence.</p>
+<p>No human being on the floor read it before the market moved. Machines elsewhere parsed the text in a few thousandths of a second and sold. On Kat&#x27;s ladder the E-mini went from 6,812.50 to 6,791.00 in under a second, a drop of twenty-one and a half points, and kept sliding to 6,778. Her delta number flashed, the quoter sold futures into the fall, and the number went back to near zero. Then the future bounced, and the quoter bought back higher what it had just sold lower. That&#x27;s what being short gamma means: every reversal costs.</p>
+<p>By 1:04 the index was down half a percent and steady.</p>
+<p>The market had been pricing a move of about forty-six points in either direction by the close. Kat had sold that expectation to the public all week. What had arrived so far was thirty-four.</p>
+<p>&quot;Width to one-point-five,&quot; she said, mostly to herself, and typed it. &quot;Size to one.&quot;</p>
+<p>Then the flow came. Every fund that had waited for the statement now wanted to adjust, every retail account that had bought a lottery ticket wanted to cash it or throw it away, and spreads across the product were still twice their normal width. Ostrander&#x27;s quotes sat in the middle of it. The fill screen scrolled too fast to read. Kat ignored the fills and watched the markouts, one column of small numbers turning green or red a second after each trade. They were mostly green.</p>
+<p>At 1:30 the Chair began the press conference and the index dropped another eleven points on the answer to the second question, then recovered nine. Kat widened, waited ninety seconds, and tightened again.</p>
+<p>Between 1:00 and 1:40 the desk traded sixty thousand contracts at an average edge of four cents. Four cents on a hundred-dollar multiplier is four dollars a contract, and sixty thousand of them came to $240,000.</p>
+<h2 id="3-00-p-m-expiry">3:00 p.m. Expiry</h2>
+<p>At 3:00 the options expiring that day stopped trading, and at the closing bell the index printed a value nineteen points below where it had stood at one o&#x27;clock.</p>
+<p>That number settled everything. A put struck above it was worth the difference, and a call struck above it was worth nothing. The forty-one thousand expiring contracts on Ostrander&#x27;s books would be gone by morning, replaced in the clearing firm&#x27;s file by one net cash figure.</p>
+<p>Kat had sold the market a forty-six-point afternoon, and it had moved nineteen. After the cost of hedging through two reversals, the short gamma position had kept a little over six hundred thousand of the nine she could have made in a dead-still market.</p>
+<p>She stood up for the first time since noon. &quot;That&#x27;s a fine Fed day,&quot; she said to Eli. &quot;About one in five of them goes the other way. That&#x27;s why Tom&#x27;s grid exists.&quot;</p>
+<h2 id="3-30-p-m-proving-it">3:30 p.m. Proving it</h2>
+<p>Bea Lindholm ran trading operations. Her day got serious when everyone else&#x27;s was winding down.</p>
+<p>The firm had done 1.9 million trades. Every listed option among them would be cleared by the Options Clearing Corporation, the single clearinghouse that stands in the middle of every listed options trade in the country. The futures would go through CME Clearing. Ostrander was a member of neither. Like most market makers its size, it paid one of a small group of bank-owned clearing firms to carry its positions and guarantee its trades.</p>
+<p>Each afternoon Bea&#x27;s team matched three records against each other: what Ostrander&#x27;s systems said it had traded, what the clearing firm said, and what the clearinghouses said. Her screen was a list titled BREAKS, and at 3:40 it had three lines.</p>
+<p>Two were timing. Trades had printed in the last second before the close and landed on different sides of a cutoff. The third was real. CME had busted an E-mini trade at 1:00:01 under its error-trade rules, the busted fill was still sitting in Ostrander&#x27;s position, and tonight&#x27;s seventy-two-cell grid would have been computed on forty contracts that didn&#x27;t exist. She removed it, noted why, and messaged Tom.</p>
+<p>Then she turned to margin. The clearing firm ran the firm&#x27;s whole portfolio through its risk model, set the short options against the futures that hedged them, and produced one number: the collateral Ostrander had to have on deposit by morning. Tonight it was $61 million, down four from yesterday because so much had expired. Finance would move the difference.</p>
+<p>The clearing firm could raise that number on any day it chose, and it could decline to carry the firm at all. Four times a year, Walt had lunch with its people. He picked up the check every time.</p>
+<h2 id="4-30-p-m-the-monitor">4:30 p.m. The monitor</h2>
+<p>The screen by the kitchen showed the firm&#x27;s day.</p>
+<p>INDEX OPTIONS +1.45. SINGLE STOCK +0.38. ETF ARB +0.21. FUTURES +0.26. FIRM +2.30.</p>
+<p>The figures were in millions. Dmitri&#x27;s number was the thin one. He&#x27;d spent a hundred minutes at one-fifth size because it rained in Ohio.</p>
+<p>Nobody stopped to look at the screen. On other days it showed a minus sign in front of a similar number, and people got coffee under it just the same. The partners didn&#x27;t judge the firm by one day. They cared that it had been right slightly more often than wrong on roughly 240 trading days a year for twenty-two years.</p>
+<p>Pay followed the monitor at a distance. Everyone drew a salary. In December a share of the year&#x27;s profit went into a pool, was divided among desks and then among people, and in a good year came to several times base. Leaving was costly too. Most traders and researchers had signed agreements that would keep them out of the industry, on salary, for six months to a year after they resigned. At a few competitors it ran to two years, and at least one famous rival used no such agreements at all.</p>
+<p>Tom sent the partners his evening note. It listed positions by desk, the new grid, and one limit event, the reject storm at 9:40 that the gateway had stopped, with a root-cause review on Thursday.</p>
+<p>Walt read it at the standing table with his jacket on. He&#x27;d spent a career moving from a pit, where you could see the man who was about to take your money, to a building full of screens, where you never could. The firm was nine people&#x27;s savings, guarded by a two-microsecond check and by the judgment of employees half his age. He forwarded the note to the other eight without comment, as he did every night.</p>
+<p>In Tucson, Imani Clarke booked the second of Joan&#x27;s two dates and went back to the simulator. She had a payout to qualify for by Friday.</p>
+<p>Mira was still at her desk on the research floor. The Russell signal was running beside the live market, generating orders that went nowhere, and it had thirty days to prove itself.</p>
+<nav class="pager" aria-label="Stories">
+<a rel="prev" href="/finance-college/stories/quarter-end/">Previous: Quarter-End</a>
+<a rel="next" href="/finance-college/stories/the-cargo/">Next: The Cargo</a>
+<a href="/finance-college/stories/">All stories</a>
+</nav>
+<footer class="notice">These stories are fiction. The people, firms, trades and prices are invented to show how things happen in markets. Real exchanges, companies, rules and past events appear as background. Nothing here is financial advice.<small class="fees">* Fees and costs in these stories are fictional.</small></footer>
+</article>
+</div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; 2026 Rook Dynamics LLC</div>
+    <ul class="plain">
+      <li><a href="/finance-college/">Finance College</a></li>
+      <li><a href="/finance-college/support/">Support</a></li>
+      <li><a href="/finance-college/terms/">Terms</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="/finance-college/assets/fc.js"></script>
+</body>
+</html>
